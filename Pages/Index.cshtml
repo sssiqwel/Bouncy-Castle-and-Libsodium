@@ -1,0 +1,14 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p class="mb-4">Выберите задание:</p>
+    <div class="d-flex gap-2 justify-content-center flex-wrap">
+        <a class="btn btn-primary" asp-page="/BouncyCastle">Bouncy Castle (AES)</a>
+        <a class="btn btn-outline-primary" asp-page="/Libsodium">Libsodium</a>
+    </div>
+</div>
